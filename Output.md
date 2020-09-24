@@ -10,6 +10,8 @@ The syntax for these two methods is the same.
 
 **Note:** Plotting pauses the code: Due to a quirk of matplotlib, the package we use to plot graphs, the code will stall every time it plots something. To continue the code, the user will have to close all open plots. (If using pycharm, scientific mode might bypass this problem)
 
+**Note:** Saving: Data is saved in xlsx (Excel) files. The file name will automatically describe the data being saved. Sometimes the file will not appear until the code has finished running.
+
 #### Commands:
 The user can use the following commands:
  - `<plot/save> neuron <data_name> <function>  {<Neurons>} {<times>}`: \
