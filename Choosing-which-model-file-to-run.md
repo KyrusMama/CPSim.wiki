@@ -1,4 +1,4 @@
-#### Choose which file to run:
+#### Choosing which file to run:
 
 When you run the code for the first time, the code will prompt you to enter the model file name that you want to use in the console.
 
