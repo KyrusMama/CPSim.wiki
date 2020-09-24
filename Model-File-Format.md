@@ -1,6 +1,6 @@
 All models are built, edited and saved in txt files. 
 These txt files are broken up into four sections:
- 1. **Simulator_setup:** \
+ 1. [**Simulator_setup:**](https://github.com/KyrusMama/CPSim/wiki/Simulator-setup) \
  Used to define general model details, like how long the simulation should run for, etc. 
  2. **Model_structure:** \
  Used to build all neurons and synapses in the model.
