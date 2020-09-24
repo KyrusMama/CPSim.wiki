@@ -13,5 +13,5 @@ To run CPSim, the following packages must be available:
 
 You can find instructions on how to install/manage packages on pycharm [here](https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html)
 
-To run the simulator, the user must run main.py.\
+To run the simulator, the user must run **main.py**.\
 You can find information on running code on pycharm [here](https://www.jetbrains.com/help/pycharm/creating-and-running-your-first-python-project.html#runconfig)
