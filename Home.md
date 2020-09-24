@@ -1,0 +1,2 @@
+# Welcome to the CPSim wiki!
+Here you will be able to find detailed explanations of how to use the code, as well as the mechanics behind the code.
