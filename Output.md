@@ -1,0 +1,46 @@
+#### Output
+Without choosing outputs, the model will run, but once the simulation is complete, there will be no feedback to the user. Therefore the user should always choose some form of output.
+
+There are two ways the user can choose outputs:
+ - By stating the desired outputs in the Output section of the  model txt file. 
+ - By typing the desired outputs in the console after the simulator has finished.
+The syntax for these two methods is the same. 
+
+**Note:** `end`: the user can also use the `end` command. If used in the model file, it will end the model without allowing the user to input any desired plots or saves. If used in the console, it will end the code. 
+
+**Note:** Plotting pauses the code: Due to a quirk of matplotlib, the package we use to plot graphs, the code will stall every time it plots something. To continue the code, the user will have to close all open plots. (If using pycharm, scientific mode might bypass this problem)
+
+#### Commands:
+The user can use the following commands:
+ - `<plot/save> neuron <data_name> <function>  {<Neurons>} {<times>}`: \
+ Used to plot or save things like the voltage or firing of neurons. \
+`<data_name>` should be either "voltage" or "output". \
+Special cases:
+    - `plot neuron raster raster {<Neurons>} {<times>}`: This will plot a raster plot of the firing of the specified neurons at the specified times. Note that raster plots cannot be saved (consider using `<data_name>` = output, `<function>` = raw instead)
+    - `plot neuron <data_name> spec {<Neurons>} {<times>}`: 
+This will plot a spectrogram/sonogram of the specified data_name, for the specified neurons over the specified times (it used the mean over all specified neurons). Note that the spectrogram cannot be saved. 
+
+ - `<plot/save> synapse <data_name> <function> {<Neurons from>} {<Neurons to>} {<times>}`: \
+This refers to all the synapses from `<Neurons from>` to `<Neurons to>`. \
+`<data_name>` should be "weight". \
+Special cases:
+    - `plot synapse <data_name> spec {<Neurons from>} {<Neurons to>} {<times>}`: 
+This will plot a spectrogram/sonogram of the specified data_name, for the specified synapses over the specified times (it used the mean over all specified synapses). Note that the spectrogram cannot be saved. 
+
+ - `<plot/save> connection <data_name> <function> <connection_name> {<times>}`: \
+This refers to all the synapses in the connection `<connection_name>`. \
+`<data_name>` should be "weight". \
+Special cases:
+    - `plot synapse <data_name> spec <connection_name> {<times>}`: 
+This will plot a spectrogram/sonogram of the specified data_name, for the specified synapses over the specified times (it used the mean over all specified synapses). Note that the spectrogram cannot be saved. 
+
+#### Functions:
+When plotting or saving data, the user must choose to apply one of several functions to the chosen data:
+`<function>` =:
+ - `raw`: This is the most basic function. It has no effect on the data, and can be thought of as default. Note that if you use raw for multiple neurons or synapses, you will get multiple plots, one for each neuron or synapse. 
+ - `mean`: This computes the mean of all the data over all the neurons or synapses. eg: You can use this to get the "local feild potential" of a group of neurons. 
+ - `psd`: This will compute the power spectral density for the data. Note that if you use psd for multiple neurons or synapses, you will get multiple plots, one for each neuron or synapse. 
+ - `mean_psd`: This will compute the average power spectral density for the data (averaged over all neurons/synapses). 
+
+
+Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
