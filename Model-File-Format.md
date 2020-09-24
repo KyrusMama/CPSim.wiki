@@ -2,11 +2,11 @@ All models are built, edited and saved in txt files.
 These txt files are broken up into four sections:
  1. [**Simulator_setup:**](https://github.com/KyrusMama/CPSim/wiki/Simulator-setup) \
  Used to define general model details, like how long the simulation should run for, etc. 
- 2. **Model_structure:** \
+ 2. [**Model_structure:**](https://github.com/KyrusMama/CPSim/wiki/Model-structure) \
  Used to build all neurons and synapses in the model.
- 3. **Parameters:** \
+ 3. [**Parameters:**](https://github.com/KyrusMama/CPSim/wiki/Parameters) \
  Used to edit parameter values for all neurons and synapses. Also used to define any external stimuli. 
- 4. **Output:** \
+ 4. [**Output:**](https://github.com/KyrusMama/CPSim/wiki/Output) \
  Used to declare what the output of the model should be. For example, what data should the model plot or save.
 
 The general layout should therefore look as follows:
