@@ -63,7 +63,7 @@ edit_neurons {extra}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.1
 edit_connection OSN_to_extra initial_weight 0.013,  E 70, tau1 1, tau2 4
 
 # Simulate OSN neurons every in an oscillatory pattern with frequency 8Hz, 
-# centered on neuron 50, with a deviation of 20, and maximum
+# centered on neuron 50, with a deviation of 20, and maximum of 1V
 sniff {OSN} {50:450} 1. 8 50 20
 
 Output:
