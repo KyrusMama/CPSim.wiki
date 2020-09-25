@@ -54,7 +54,7 @@ final_timestep 500
 Model_structure:
 group basic OSN 100
 group basic extra 100
-connect OSN_to_extra basic {OSN} {extra} 0.9
+connect OSN_to_extra basicS {OSN} {extra} 0.9
 
 
 Parameters:
