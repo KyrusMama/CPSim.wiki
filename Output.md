@@ -136,3 +136,17 @@ edit_connection OSN_to_extra_inhib initial_weight -0.0001,  E 70, tau1 1, tau2 4
 
 sniff {OSN} {50:450} 1. 8 50 10
 ```
+You wish to see the overall effect of learning in the model. Since all synapses are from OSN to extra, you decide to plot the mean weight of all of them, over all time. 
+```
+plot synapse weight mean {OSN} {extra} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei1.png)
+
+You are pleased with the output, but you realize that your model contains two different types of synapses, some excitatory, some inhibitory. You decide to plot the mean weight of these two connections separately. 
+```
+plot connection weight mean OSN_to_extra {:}
+plot connection weight mean OSN_to_extra_inhib {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei2.png)
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei3.png)
+Seeing the results, you realize that the weights of OSN_to_extra were increasing and the weights of OSN_to_extra_inhib  were decreasing. You also notice that the sum of the weights of these two groups is equal to that in your first weight graph. 
