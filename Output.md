@@ -54,7 +54,7 @@ Note: You can find a brief introduction to power spectral density and spectrogra
 [Raster plots](#raster-plots)\
 [Voltage and output, raw and mean](#voltage-and-output-raw-and-mean)\
 [Synaptic weight, mean](#synaptic-weight-mean)\
-[Voltage power spectrum](#voltage-power-spectrum)
+[Voltage power spectrum](#voltage-power-spectrum)\
 [Power spectrums and spectrograms](#power-spectrums-and-spectrograms)
 
 
