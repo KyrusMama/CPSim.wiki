@@ -37,4 +37,7 @@ plot neuron raster raster {:} {:}
 end
 ```
 Outputted plots:
+Voltages of all neurons:
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_stim1_voltages.png)
+Raster plot:
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_stim1_raster.png)
