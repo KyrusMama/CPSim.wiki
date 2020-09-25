@@ -202,3 +202,45 @@ plot neuron voltage mean_psd {150:200} {:}
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd4.png)
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd5.png)
 You notice the peak at 100Hz is only present for the first 50 neurons, and conclude that the first 50 neuron's voltages are oscillating at 20Hz and 100Hz, but the second 50 neurons are only oscillating at 20Hz. 
+
+## Power spectrums and spectrograms:
+You decide to alter your model to study basic oscillations.\
+Consider:
+```
+Simulator_setup:
+timestep 1
+final_timestep 1000
+
+Model_structure:
+group basic OSN 100
+
+Parameters:
+edit_neurons {OSN}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.1
+
+sniff {OSN} {200:600} 0.6 40 40 10
+sniff {OSN} {400:800} 0.6 100 60 10
+```
+To start you decide to take a look at the raster plot of all the neurons. 
+```
+plot neuron raster raster {:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_spe1.png)
+
+You notice the oscillations in the raster plot, and decide to study them further by plotting the mean power spectrum of all neurons.
+```
+plot neuron output mean_psd {:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_spe2.png)
+
+You notice the peaks at 40Hz and 100Hz, and now know that those frequencies compose the signal. You notice that in the raster plot, the two frequencies are present at different times. To get a better understanding of how the frequency changes with time, you decide to plot a spectrogram of all neurons (averaged). 
+```
+plot neuron output spec {:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_spe3.png)
+
+The spectrogram shows you that the 40Hz signal starts before the 100Hz signal starts, and that to 40Hz signal ends before the 100Hz signal ends. In the raster plot, you notice that the two frequencies are targeting different groups of neurons. To isolate one of these groups, you decide to plot a spectrogram of neurons 50 onward. 
+```
+plot neuron output spec {50:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_spe4.png)
+You notice from the spectrogram that neurons 50 onward do not contain the 40Hz signal, only the 100Hz signal. 
