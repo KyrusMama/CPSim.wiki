@@ -48,7 +48,7 @@ When plotting or saving data, the user must choose to apply one of several funct
 Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
 
 
-#### Examples:
+# Examples:
 Consider
 ```
 Simulator_setup:
@@ -67,7 +67,7 @@ edit_connection OSN_to_extra initial_weight 0.0001,  E 70, tau1 1, tau2 4,  exit
 
 sniff {OSN} {50:450} 1. 8 50 10
 ```
-##### Raster plots:
+## Raster plots:
 We could plot a raster plot of all the neurons over all timesteps:
 ```
 plot neuron raster raster {:} {:}
@@ -85,7 +85,7 @@ plot neuron raster raster {OSN} {200:}
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster3.png)
 
 
-##### Voltage and output, raw and mean:
+## Voltage and output, raw and mean:
 Say you are trying to analyze the above example. You've seen some raster plots, but it might be valuable to look at the individual voltages involved.\
 You plot voltages for all neurons over all times
 ```
