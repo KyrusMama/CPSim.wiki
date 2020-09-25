@@ -19,7 +19,7 @@ The user can use the following commands:
  - `<plot/save> neuron <data_name> <function>  {<Neurons>} {<times>}`: \
  Used to plot or save things like the voltage or firing of neurons. \
 `<data_name>` should be either "voltage" or "output". \
-Special cases:
+**Special cases:**
     - `plot neuron raster raster {<Neurons>} {<times>}`: This will plot a raster plot of the firing of the specified neurons at the specified times. Note that raster plots cannot be saved (consider using `<data_name>` = output, `<function>` = raw instead)
     - `plot neuron <data_name> spec {<Neurons>} {<times>}`: 
 This will plot a spectrogram/sonogram of the specified data_name, for the specified neurons over the specified times (it used the mean over all specified neurons). Note that the spectrogram cannot be saved. 
@@ -27,14 +27,14 @@ This will plot a spectrogram/sonogram of the specified data_name, for the specif
  - `<plot/save> synapse <data_name> <function> {<Neurons from>} {<Neurons to>} {<times>}`: \
 This refers to all the synapses from `<Neurons from>` to `<Neurons to>`. \
 `<data_name>` should be "weight". \
-Special cases:
+**Special cases:**
     - `plot synapse <data_name> spec {<Neurons from>} {<Neurons to>} {<times>}`: 
 This will plot a spectrogram/sonogram of the specified data_name, for the specified synapses over the specified times (it used the mean over all specified synapses). Note that the spectrogram cannot be saved. 
 
  - `<plot/save> connection <data_name> <function> <connection_name> {<times>}`: \
 This refers to all the synapses in the connection `<connection_name>`. \
 `<data_name>` should be "weight". \
-Special cases:
+**Special cases:**
     - `plot synapse <data_name> spec <connection_name> {<times>}`: 
 This will plot a spectrogram/sonogram of the specified data_name, for the specified synapses over the specified times (it used the mean over all specified synapses). Note that the spectrogram cannot be saved. 
 
