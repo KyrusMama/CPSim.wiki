@@ -49,3 +49,37 @@ Note: You can find a brief introduction to power spectral density and spectrogra
 
 
 #### Examples:
+Consider
+```
+Simulator_setup:
+timestep 1
+final_timestep 500
+
+Model_structure:
+group basic OSN 100
+group basic extra 100
+connect OSN_to_extra basicS {OSN} {extra} 0.9
+
+Parameters:
+edit_neurons {OSN}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_neurons {extra}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_connection OSN_to_extra initial_weight 0.0001,  E 70, tau1 1, tau2 4,  exite_width 9, inhib_width 20.0, exite_magnitude 1.0, inhib_magnitude 1.0, weight_change 0.0005
+
+sniff {OSN} {50:450} 1. 8 50 10
+```
+##### Raster plots:
+We could plot a raster plot of all the neurons over all timesteps:
+```
+plot neuron raster raster {:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster1.png)
+However, what if we wanted only the plots for group OSN, over all time?
+```
+plot neuron raster raster {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster2.png)
+Furthermore, what if we wanted only the plots for group OSN, but only from timestep 200 onward?
+```
+plot neuron raster raster {OSN} {200:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster3.png)
