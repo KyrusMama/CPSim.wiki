@@ -73,7 +73,7 @@ end
 ```
 
 Outputted plots:
-Voltages of all neurons:
+Voltages of all neurons in group OSN:
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_stim2_voltages.png)
-Raster plot:
+Raster plot of all neurons in group OSN:
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_stim2_raster.png)
