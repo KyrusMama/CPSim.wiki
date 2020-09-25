@@ -3,6 +3,8 @@ Here you will be able to find detailed explanations of how to use the code, as w
 
 If you see a TODO, know that that section is still a work in progress. 
 
+** Important: The easiest way to build your first few models is to copy an already existing example, and modifying it. I recommend that the user does not attempt to read through all the details at the beginning, since it can get quite complicated and overwhelming. The user should try editing a pre-existing model first, and then look at the details if needed. **
+
 1. [Home](https://github.com/KyrusMama/CPSim/wiki)
 2. [Python Setup](https://github.com/KyrusMama/CPSim/wiki/Python-Setup)
 3. [Choosing which model file to run](https://github.com/KyrusMama/CPSim/wiki/Choosing-which-model-file-to-run)
