@@ -16,4 +16,4 @@ Parameters is used to specify parameter values for neurons and connections. It i
  This command attempts to replicate the stimulation received by the olfactory bulb due to respiration. The stimulus rises with inhalation and falls with exhalation, following a sinusoidal pattern with the specified frequency. Furthermore, the stimulus is also presented in a normal distribution, centered on one neuron. At the peak of inhalation, the center neuron will receive the maximum stimulus, and this stimulus will drop off for other neurons based on the standard deviation. 
  
  ##### Examples of external stimulus:
- TODO (with images)
+
