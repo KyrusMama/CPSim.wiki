@@ -49,6 +49,7 @@ Note: You can find a brief introduction to power spectral density and spectrogra
 
 
 # Examples:
+[Raster plots](## Raster plots:)
 Consider
 ```
 Simulator_setup:
