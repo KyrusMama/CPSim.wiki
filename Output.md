@@ -113,3 +113,26 @@ You plot the mean output for neurons in OSN, over all time.
 plot neuron output mean {OSN} {:}
 ```
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol4.png)
+
+## Synaptic weight, mean
+You decide to alter your model to include some learning. \
+Consider:
+```
+Simulator_setup:
+timestep 1
+final_timestep 500
+
+Model_structure:
+group basic OSN 100
+group basic extra 100
+connect OSN_to_extra hat {OSN} {extra} 0.9
+connect OSN_to_extra_inhib hat {OSN} {extra} 0.9
+
+Parameters:
+edit_neurons {OSN}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_neurons {extra}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_connection OSN_to_extra initial_weight 0.0001,  E 70, tau1 1, tau2 4,  exite_width 9, inhib_width 20.0, exite_magnitude 1.0, inhib_magnitude 1.0, weight_change 0.0005
+edit_connection OSN_to_extra_inhib initial_weight -0.0001,  E 70, tau1 1, tau2 4,  exite_width 9, inhib_width 20.0, exite_magnitude 1.0, inhib_magnitude 1.0, weight_change -0.0005
+
+sniff {OSN} {50:450} 1. 8 50 10
+```
