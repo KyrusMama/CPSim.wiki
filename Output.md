@@ -46,3 +46,6 @@ When plotting or saving data, the user must choose to apply one of several funct
 
 
 Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
+
+
+#### Examples:
