@@ -16,4 +16,25 @@ Parameters is used to specify parameter values for neurons and connections. It i
  This command attempts to replicate the stimulation received by the olfactory bulb due to respiration. The stimulus rises with inhalation and falls with exhalation, following a sinusoidal pattern with the specified frequency. Furthermore, the stimulus is also presented in a normal distribution, centered on one neuron. At the peak of inhalation, the center neuron will receive the maximum stimulus, and this stimulus will drop off for other neurons based on the standard deviation. 
  
  ##### Examples of external stimulus:
+Consider:
+```
+Simulator_setup:
+timestep 1
+final_timestep 70
 
+Model_structure:
+group basic Sensory 25
+
+Parameters:
+edit_neurons {Sensory}    time_constant 10, sigmoid_center 2, sigmoid_slope 0.01
+
+# Simulate neurons 2,7,12,17,22 every 6 timesteps with 1V
+estim {2:25:5} {::6} 1
+
+Output:
+plot neuron voltage raw {:} {:}
+plot neuron raster raster {:} {:}
+end
+```
+Outputted plots:
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_stim1_voltages.png)
