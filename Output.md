@@ -73,3 +73,13 @@ We could plot a raster plot of all the neurons over all timesteps:
 plot neuron raster raster {:} {:}
 ```
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster1.png)
+However, what if we wanted only the plots for group OSN, over all time?
+```
+plot neuron raster raster {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster2.png)
+Furthermore, what if we wanted only the plots for group OSN, but only from timestep 200 onward?
+```
+plot neuron raster raster {OSN} {200:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster3.png)
