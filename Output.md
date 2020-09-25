@@ -1,4 +1,6 @@
 #### Output
+[Examples](#examples)
+
 Without choosing outputs, the model will run, but once the simulation is complete, there will be no feedback to the user. Therefore the user should always choose some form of output.
 
 There are two ways the user can choose outputs:
@@ -51,7 +53,7 @@ Note: You can find a brief introduction to power spectral density and spectrogra
 # Examples:
 [Raster plots](#raster-plots)\
 [Voltage and output, raw and mean](#voltage-and-output-raw-and-mean)\
-[Synaptic weight, mean](#synaptic-weight-mean)\
+[Synaptic weight, mean](#synaptic-weight-mean)
 
 Consider
 ```
