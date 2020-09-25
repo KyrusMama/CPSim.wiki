@@ -48,7 +48,7 @@ When plotting or saving data, the user must choose to apply one of several funct
 Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
 
 
-#### Examples:
+# Examples:
 Consider
 ```
 Simulator_setup:
@@ -67,7 +67,7 @@ edit_connection OSN_to_extra initial_weight 0.0001,  E 70, tau1 1, tau2 4,  exit
 
 sniff {OSN} {50:450} 1. 8 50 10
 ```
-##### Raster plots:
+## Raster plots:
 We could plot a raster plot of all the neurons over all timesteps:
 ```
 plot neuron raster raster {:} {:}
@@ -83,3 +83,33 @@ Furthermore, what if we wanted only the plots for group OSN, but only from times
 plot neuron raster raster {OSN} {200:}
 ```
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_raster3.png)
+
+
+## Voltage and output, raw and mean:
+Say you are trying to analyze the above example. You've seen some raster plots, but it might be valuable to look at the individual voltages involved.\
+You plot voltages for all neurons over all times
+```
+plot neuron voltage raw {:} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol1.png)
+
+These voltages look good, but there are far too many of them. You decide that it would be worth focusing in on only 20 neurons in OSN, and only on times after the 200th timestep. 
+You plot voltages for neuron 50 to 70, after the 200th timestep. 
+```
+plot neuron voltage raw {50:70} {200:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol2.png)
+
+Having focused in on a few neurons in OSN, you decide that it would be a good idea to get a general overview of the average voltage of neurons in OSN.
+You plot mean voltage for neurons in OSN, over all time. 
+```
+plot neuron voltage mean {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol3.png)
+
+Now you have an understanding of the overall voltage of OSN. You wonder if the neurons in OSN are following the voltage, as they should. You decide to compute the average output (firing) of all the neurons in OSN. 
+You plot the mean output for neurons in OSN, over all time. 
+```
+plot neuron output mean {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol4.png)
