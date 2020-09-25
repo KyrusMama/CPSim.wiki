@@ -156,3 +156,48 @@ plot connection weight mean OSN_to_extra_inhib {:}
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei2.png)
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei3.png)
 Seeing the results, you realize that the weights of OSN_to_extra were increasing and the weights of OSN_to_extra_inhib  were decreasing. You also notice that the sum of the weights of these two groups is equal to that in your first weight graph. 
+
+## Voltage power spectrum
+You decide to alter your model to study sniff inputs. \
+Consider:
+```
+Simulator_setup:
+timestep 1
+final_timestep 500
+
+Model_structure:
+group basic OSN 100
+group basic OSN2 100
+
+Parameters:
+edit_neurons {OSN}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_neurons {OSN2}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+
+sniff {OSN} {50:450} 1. 20 50 20
+sniff {OSN2} {50:450} 1. 20 150 30
+sniff {OSN2} {50:450} -2. 100 125 10
+```
+Based on the inputs, you suspect that there are oscillations in the two groups. You decide to plot the power spectrum for all neurons in group OSN, over all time.
+```
+plot neuron voltage psd {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd1.png)
+You notice the peaks at 20Hz (20 on the X-axis), which means the voltages of these neurons are oscillating at 20Hz. You decide to look at the average power spectrum for group OSN. 
+```
+plot neuron voltage mean_psd {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd2.png)
+
+You are satisfied with your analysis of OSN and decide to move on to OSN2. You again decide to plot the power spectrum for each neuron in OSN2 over all time. 
+```
+plot neuron voltage psd {OSN2} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd3.png)
+You notice that while most neurons have a short peak at 20Hz, some neurons also have a peak at 80Hz. To investigate further, you decide to plot the mean power spectrum of the first 50 and the second 50 neurons in OSN2 separately. 
+```
+plot neuron voltage mean_psd {100:150} {:}
+plot neuron voltage mean_psd {150:200} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd4.png)
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_psd5.png)
+You notice the peak at 80Hz is only present for the first 50 neurons, and conclude that the first 50 neuron's voltages are oscillating at 20Hz and 80Hz, but the second 50 neurons are only oscillating at 20Hz. 
