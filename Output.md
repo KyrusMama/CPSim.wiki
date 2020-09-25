@@ -94,8 +94,22 @@ plot neuron voltage raw {:} {:}
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol1.png)
 
 These voltages look good, but there are far too many of them. You decide that it would be worth focusing in on only 20 neurons in OSN, and only on times after the 200th timestep. 
-You plot voltages for neuron 50 to 70, over all time. 
+You plot voltages for neuron 50 to 70, after the 200th timestep. 
 ```
 plot neuron voltage raw {50:70} {200:}
 ```
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol2.png)
+
+Having focused in on a few neurons in OSN, you decide that it would be a good idea to get a general overview of the average voltage of neurons in OSN.
+You plot mean voltage for neurons in OSN, over all time. 
+```
+plot neuron voltage mean {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol3.png)
+
+Now you have an understanding of the overall voltage of OSN. You wonder if the neurons in OSN are following the voltage, as they should. You decide to compute the average output (firing) of all the neurons in OSN. 
+You plot the mean output for neurons in OSN, over all time. 
+```
+plot neuron output mean {OSN} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol4.png)
