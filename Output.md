@@ -1,4 +1,6 @@
 #### Output
+[Examples](#examples)
+
 Without choosing outputs, the model will run, but once the simulation is complete, there will be no feedback to the user. Therefore the user should always choose some form of output.
 
 There are two ways the user can choose outputs:
@@ -49,6 +51,10 @@ Note: You can find a brief introduction to power spectral density and spectrogra
 
 
 # Examples:
+[Raster plots](#raster-plots)\
+[Voltage and output, raw and mean](#voltage-and-output-raw-and-mean)\
+[Synaptic weight, mean](#synaptic-weight-mean)
+
 Consider
 ```
 Simulator_setup:
@@ -113,3 +119,40 @@ You plot the mean output for neurons in OSN, over all time.
 plot neuron output mean {OSN} {:}
 ```
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_vol4.png)
+
+## Synaptic weight, mean
+You decide to alter your model to include some learning. \
+Consider:
+```
+Simulator_setup:
+timestep 1
+final_timestep 500
+
+Model_structure:
+group basic OSN 100
+group basic extra 100
+connect OSN_to_extra hat {OSN} {extra} 0.9
+connect OSN_to_extra_inhib hat {OSN} {extra} 0.9
+
+Parameters:
+edit_neurons {OSN}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_neurons {extra}    time_constant 1,   sigmoid_center 0.7, sigmoid_slope 0.15
+edit_connection OSN_to_extra initial_weight 0.0001,  E 70, tau1 1, tau2 4,  exite_width 9, inhib_width 20.0, exite_magnitude 1.0, inhib_magnitude 1.0, weight_change 0.0005
+edit_connection OSN_to_extra_inhib initial_weight -0.0001,  E 70, tau1 1, tau2 4,  exite_width 9, inhib_width 20.0, exite_magnitude 1.0, inhib_magnitude 1.0, weight_change -0.0005
+
+sniff {OSN} {50:450} 1. 8 50 10
+```
+You wish to see the overall effect of learning in the model. Since all synapses are from OSN to extra, you decide to plot the mean weight of all of them, over all time. 
+```
+plot synapse weight mean {OSN} {extra} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei1.png)
+
+You are pleased with the output, but you realize that your model contains two different types of synapses, some excitatory, some inhibitory. You decide to plot the mean weight of these two connections separately. 
+```
+plot connection weight mean OSN_to_extra {:}
+plot connection weight mean OSN_to_extra_inhib {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei2.png)
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/example_out_wei3.png)
+Seeing the results, you realize that the weights of OSN_to_extra were increasing and the weights of OSN_to_extra_inhib  were decreasing. You also notice that the sum of the weights of these two groups is equal to that in your first weight graph. 
