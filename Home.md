@@ -20,6 +20,7 @@ If you see a TODO, know that that section is still a work in progress.
    + [Synapse Types and Parameters](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters)
 
 
-
-
 ## Examples:
+7. Full Model Examples:
+   + [Auditory Example](https://github.com/KyrusMama/CPSim/wiki/Auditory-Example)
+   + [Olfaction Oscillation Example](https://github.com/KyrusMama/CPSim/wiki/Olfaction-Oscillation-Example)
