@@ -57,7 +57,7 @@ In particular, note that LASN_to_LI and RASN_to_RI are excitatory (E = 70), but 
 
 We also stimulate the sensory neurons as follows: \
 For the first 250ms, we stimulate the left sensory neurons before the right sensory neurons (meaning the sound is coming from the left). This stimulation occurs once every 50ms. \
-For the remaining 250ms, we stimulate the right sensory neurons before the left sensory neurons (meaning the sound is coming from the right). This stimulation also occurs once every 50ms. \
+For the remaining 250ms, we stimulate the right sensory neurons before the left sensory neurons (meaning the sound is coming from the right). This stimulation also occurs once every 50ms. 
 
 ### And thus the model is built. 
 Once the model runs, we will be able to plot some outputs to get an idea. 
