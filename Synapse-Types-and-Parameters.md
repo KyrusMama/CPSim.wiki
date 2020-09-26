@@ -21,4 +21,5 @@ You can study the effect of the tau values on the g graph [here](https://www.des
 ##### Learning rule:
 These synapses have a simple learning rule. Their synaptic weight can only increase, and it will increase in proportion to `(number of 
 recent presynaptic spikes)x(number of recent postsynaptic spikes)`
+ - `sniff_cycle_period`: This parameter is equal to the number of time steps which are considered "recent" as mentioned above.
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. 
