@@ -19,4 +19,6 @@ You can study the effect of the tau values on the g graph [here](https://www.des
     - Note that a negative weight will attempt to **push** the the postsynaptic neuron's voltage away from `E` (the synapse will get stronger the further apart they get). 
 
 ##### Learning rule:
+These synapses have a simple learning rule. Their synaptic weight can only increase, and it will increase in proportion to `(number of 
+recent presynaptic spikes)x(number of recent postsynaptic spikes)`
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. 
