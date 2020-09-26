@@ -19,7 +19,17 @@ You can study the effect of the tau values on the g graph [here](https://www.des
     - Note that a negative weight will attempt to **push** the the postsynaptic neuron's voltage away from `E` (the synapse will get stronger the further apart they get). 
 
 ##### Learning rule:
-These synapses have a simple learning rule. Their synaptic weight can only increase, and it will increase in proportion to `(number of 
+These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
 recent presynaptic spikes)x(number of recent postsynaptic spikes)`
  - `sniff_cycle_period`: This parameter is equal to the number of time steps which are considered "recent" as mentioned above.
- - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. 
+ - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
+
+###### Default values:
+ - `E`: 70.0
+ - `tau1`: 1.0
+ - `tau2`: 2.0
+ - `initial_weight`: 1.0
+ - `weight_change`: 0.0
+ - `relevant_spike_no`: 20
+ - `sniff_cycle_period`: 100
+
