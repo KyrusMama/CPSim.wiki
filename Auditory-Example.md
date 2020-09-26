@@ -86,3 +86,10 @@ We can see that LI (row 2, column 1 and 2) experiences excitation over the first
 
 You can see that the opposite is true for the remaining 250ms. 
 
+Now we decide that we want to show off to our friends (if any) by sending them data from this model. You could always take a screenshot of the graphs, but (for whatever reason) you decide that you'd rather send them an Excel file containing the neuron's firing pattern. 
+
+You use the following command
+```
+save neuron output raw {:} {:}
+```
+This builds and saves an Excel file containing indicating for each time step if a neuron fired or not (with 1s and 0s). 
