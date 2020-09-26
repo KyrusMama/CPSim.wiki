@@ -5,7 +5,7 @@ As of now the model supports three types of neurons:
 ### basic - Standard Leaky integrate and fire neurons. 
 These neurons are the ones should probably be using the most often.
 
-**Features:**
+Parameters: `time_constant`, `sigmoid_center`, `sigmoid_slope`\
  - `time_constant`: The time constant affects how rapidly the neuron's voltage will change. This change can either be the leak, or the change resulting from another neuron synapsed onto this neuron. Note that this does not effect external stimuli.  
     - Leak: they have a fixed resting voltage set to 0. The voltage of an isolated neuron will gradually return to 0 over time. 
  - Probabilistic firing: These neurons have a probability of firing, which is determined by their voltage as well as by the two parameters:
