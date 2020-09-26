@@ -4,7 +4,7 @@ As of now, the model supports four types of synapses.
 ## basicS - Basic firing synapse
 
 ##### Parameters:
-`E`, `tau1`, `tau2`, `initial_weight`, `weight_change`, `relevant_spike_no`, `sniff_cycle_period`
+`E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight`, `weight_change`, `sniff_cycle_period`
 
  - The 'g' function: This function allows the output of a synapse to be more gradual. When the presynaptic neuron fires, the synapse will change its effect based of the number of time steps between the firing and the current time. This graph of the synapses' strength vs time from a spike is included below, and depends on two parameters:
     - `tau1`, `tau2`: these two parameters are interchangeable. They should both be greater or equal to zero, but they should not have the same value (`tau1` should never equal `tau2`). Higher tau values increase the duration of the synapse's effect, and the higher the difference between the two tau values is, the closer the peak will be to 0. 
@@ -18,6 +18,27 @@ You can study the effect of the tau values on the g graph [here](https://www.des
  - `initial_weight`: This is the weight of the synapse at the beginning of the model. If there is no learning, it will remain the weight permanently. The higher the weight of the synapse, the more of an effect it will have. If the weight is negative, the synapse will be inhibitory (if `E` is positive). 
     - Note that a negative weight will attempt to **push** the the postsynaptic neuron's voltage away from `E` (the synapse will get stronger the further apart they get). 
 
+##### Learning rule:
+These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
+recent presynaptic spikes)x(number of recent postsynaptic spikes)`
+ - `sniff_cycle_period`: This parameter is equal to the number of time steps which are considered "recent" as mentioned above.
+ - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
+
+###### Default values:
+ - `E`: 70.0
+ - `tau1`: 1.0
+ - `tau2`: 2.0
+ - `initial_weight`: 1.0
+ - `weight_change`: 0.0
+ - `relevant_spike_no`: 20
+ - `sniff_cycle_period`: 100
+
+## STDPS - Basic firing synapse with Spike timing dependent plasticity
+
+##### Parameters:
+`E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight`, `weight_change`, `STDP_slope`, `STDP_amplitude`
+
+The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are the same as for the basic synapse 
 ##### Learning rule:
 These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
 recent presynaptic spikes)x(number of recent postsynaptic spikes)`
