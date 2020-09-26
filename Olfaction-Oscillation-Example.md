@@ -77,3 +77,12 @@ Notice that in OSN, we see the expected 8Hz sniff input. \
 However, in Mitral we see the same 8Hz input for the same neurons but with an additional high frequency oscillation over the 8Hz input. \
 Similarly for GC, we also see the 8Hz input, although it is not for a specific group of neurons here. We also high an additional high frequency oscillation over the 8Hz input. 
 
+You decide that you'd like more detailed information, and decide to to focus in on group GC. You decide to plot the average voltage of all neurons in GC over time. 
+```
+plot neuron voltage mean {GC} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/olfac2.png)
+
+It is visible in the image that the average voltage of GC increases and decreases at a slow pace, but within these large increases and decreases there are smaller, shorter oscillations in the voltage. 
+
+
