@@ -50,5 +50,6 @@ Note that these neurons must be used with non spiking synapses. (all synapses fr
 ##### Parameters: 
 `time_constant`
  - `time_constant`: The time constant affects how rapidly the neuron's voltage will change. This change can either be the leak, or the change resulting from another neuron synapsed onto this neuron. Note that this does not effect external stimuli.
+
 ###### Default values:
  - `time_constant`: 1.0
