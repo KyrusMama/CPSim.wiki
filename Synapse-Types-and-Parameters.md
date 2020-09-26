@@ -38,7 +38,7 @@ recent presynaptic spikes)x(number of recent postsynaptic spikes)`
 ##### Parameters:
 `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight`, `weight_change`, `STDP_slope`, `STDP_amplitude`
 
-The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are the same as for the basic synapse 
+The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are the same as for the [basic synapse](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters#basics---basic-firing-synapse)
 ##### Learning rule:
 These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
 recent presynaptic spikes)x(number of recent postsynaptic spikes)`
