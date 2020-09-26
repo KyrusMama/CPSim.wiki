@@ -15,5 +15,8 @@ If you see a TODO, know that that section is still a work in progress.
    + [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters)
    + [Output](https://github.com/KyrusMama/CPSim/wiki/Output)
 5. [Save States](https://github.com/KyrusMama/CPSim/wiki/Save-States) 
+6. Neuron and Synapse Types:
+   + [Neuron Types and Parameters](https://github.com/KyrusMama/CPSim/wiki/Neuron-Types-and-Parameters)
+
 
 ## Examples:
