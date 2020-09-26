@@ -85,4 +85,26 @@ plot neuron voltage mean {GC} {:}
 
 It is visible in the image that the average voltage of GC increases and decreases at a slow pace, but within these large increases and decreases there are smaller, shorter oscillations in the voltage. 
 
+You decide to try and figure out the frequency of these faster oscillations, and decide to plot the averaged power spectrum of the output of all GC neurons.
+```
+plot neuron output mean_psd {GC} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/olfac3.png)
+In the power spectrum, you notice one big peak at 8Hz, as expected. But you also notice two smaller peaks close together, near 60Hz. This suggests that the high frequency oscillations are around 60Hz. 
 
+You notice that in the voltage graph, the high frequency oscillations were only present during the peaks in the low frequency oscillations. To get more information on how the frequencies present change with time, you decide to plot the averaged spectrogram of the output of the GC neurons. 
+```
+plot neuron output spec {GC} {:}
+```
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/olfac4.png)
+
+It is clear in the spectrogram that the high frequency oscillations come and go at the same rate as the peaks and troughs in the low frequency oscillation. You therefore feel confident in saying that this model produced 60Hz oscillations in the olfactory bulb. 
+
+Satisfied with your work, you report to your professor with your findings. She is pleased, but she thinks that there is some more work to be done. 
+
+## Change ideas:
+ 1. Can you edit the parameters of the neurons and synapses so that the oscillations generated in the olfactory bulb go from 60Hz to 100Hz? how about from 60Hz to 30Hz? Tip: look at the explanation of what the parameters do in [Neuron Types and Parameters](https://github.com/KyrusMama/CPSim/wiki/Neuron-Types-and-Parameters) and [Synapse Types and Parameters](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters). Notice that to increase the frequency of the oscillations, you should try to increase the speed at which the neurons react to inputs, and increase how fast synapses have an effect on the postsynaptic neuron. 
+ 2. Rats don't usually breath at a constant rate, their sniff rates change over time. Can you include different frequencies of sniff inputs in the model (say 8Hz from 100-400, 12Hz from 450- 750, 4Hz from 800 to 1000)? Having done this, can you analyze the high frequency oscillations (usually 60Hz) in the model, if they are still present? Do these oscillations change frequency from 60Hz?  Tips: Look at details on external stimuli in [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters). Also, consider plotting power spectra over only limited periods in time of the model. For example, plot the power spectrum from 100-400ms, and then from 450-750ms separately. eg:
+```
+plot neuron output mean_psd {GC} {100:400}
+```
