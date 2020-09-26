@@ -25,4 +25,12 @@ If you see a TODO, know that that section is still a work in progress.
    + [Auditory Example](https://github.com/KyrusMama/CPSim/wiki/Auditory-Example)
    + [Olfaction Oscillation Example](https://github.com/KyrusMama/CPSim/wiki/Olfaction-Oscillation-Example)
 
-Examples specific to [Model Structure](https://github.com/KyrusMama/CPSim/wiki/Model-Structure), [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters) and [Output](https://github.com/KyrusMama/CPSim/wiki/Output) are present in their respective sections as well. 
+Examples specific to [Model Structure](https://github.com/KyrusMama/CPSim/wiki/Model-Structure), [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters) and [Output](https://github.com/KyrusMama/CPSim/wiki/Output) are present in their respective sections as well:\
+[Model structure examples](https://github.com/KyrusMama/CPSim/wiki/Model-Structure#examples-of-model-structure)\
+[Parameter and external stimulus examples](https://github.com/KyrusMama/CPSim/wiki/Parameters#examples-of-external-stimulus)\
+[Output (plotting and saving) examples](https://github.com/KyrusMama/CPSim/wiki/Output#examples)
+
+
+https://github.com/KyrusMama/CPSim/wiki/Model-Structure#examples-of-model-structure
+https://github.com/KyrusMama/CPSim/wiki/Parameters#examples-of-external-stimulus
+https://github.com/KyrusMama/CPSim/wiki/Output#examples
