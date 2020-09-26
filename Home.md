@@ -3,6 +3,9 @@ Here you will be able to find detailed explanations of how to use the code, as w
 
 If you see a TODO, know that that section is still a work in progress. 
 
+**Important: The easiest way to build your first few models is by copying an already existing example, and modifying it. I recommend that the user does not attempt to read through all the [Model File Format](https://github.com/KyrusMama/CPSim/wiki/Model-File-Format) details at the beginning, since it can get quite complicated and overwhelming. The user should try editing a pre-existing model first, and then look at the details if needed.**
+
+## Table of contents:
 1. [Home](https://github.com/KyrusMama/CPSim/wiki)
 2. [Python Setup](https://github.com/KyrusMama/CPSim/wiki/Python-Setup)
 3. [Choosing which model file to run](https://github.com/KyrusMama/CPSim/wiki/Choosing-which-model-file-to-run)
@@ -11,3 +14,9 @@ If you see a TODO, know that that section is still a work in progress.
    + [Model Structure](https://github.com/KyrusMama/CPSim/wiki/Model-Structure)
    + [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters)
    + [Output](https://github.com/KyrusMama/CPSim/wiki/Output)
+5. [Save States](https://github.com/KyrusMama/CPSim/wiki/Save-States) 
+6. Neuron and Synapse Types:
+   + [Neuron Types and Parameters](https://github.com/KyrusMama/CPSim/wiki/Neuron-Types-and-Parameters)
+
+
+## Examples:
