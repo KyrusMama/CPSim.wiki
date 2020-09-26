@@ -13,3 +13,6 @@ In this example `tau1`=3, `tau2=4`
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/g_graph.png)
 
 You can study the effect of the tau values on the g graph [here](https://www.desmos.com/calculator/31v44qz0ae)
+ - `E`: This parameter represents the Nernst potential. This synapse will attempt to pull the postsynaptic neuron's voltage towards this potential. If this value is negative, the synapse will be inhibitory (if the weight is positive). This is the preferred method of making a synapse inhibitory. 
+ - `initial_weight`: This is the weight of the synapse at the beginning of the model. If there is no learning, it will remain the weight permanently. The higher the weight of the synapse, the more of an effect it will have. If the weight is negative, the synapse will be inhibitory (if `E` is positive). Note that a negative weight will attempt to push the the postsynaptic neuron's voltage away from `E`. 
+ - `weight_change`: This parameter rep 
