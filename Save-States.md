@@ -1,4 +1,3 @@
-# NOTE THAT THIS IS A WORK IN PROGRESS AND MAY CONTAIN BUGS:
 # Save States:
 
 Have you ever played a video game, and then saved the game so that you can come back to it later? This simulator allows you to do something similar with the models you build. 
