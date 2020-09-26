@@ -2,7 +2,7 @@
 
 As of now the model supports three types of neurons:
 
-### basic - Standard Leaky integrate and fire neurons. 
+## basic - Standard Leaky integrate and fire neurons. 
 These neurons are the ones should probably be using the most often.
 
 ##### Parameters: 
@@ -20,3 +20,8 @@ These neurons are the ones should probably be using the most often.
  - `sigmoid_slope`: 0.0
  - `refractory_voltage`: 0.0
 
+## calcium_pyr - Calcium gated pyramidal leaky integrate and fire neurons. 
+These neurons are a variant of the basic neurons. However, when they fire a lot, or very often, it becomes more and more difficult for these neurons to fire. When the neuron stops firing, this difficulty gradually reduces to its natural value. 
+
+##### Parameters: 
+`time_constant`, `refractory_voltage`, `sigmoid_slope`, `sigmoid_center`, `calcium_inhibition_sample_t`, `calcium_inhibition_slope`
