@@ -72,6 +72,8 @@ More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-
  - `exite_magnitude`, `inhib_magnitude`: These parameters correspond to the strength of excitation and inhibition respectively. (note that both should be positive)
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will be reversed (weight will increase when it would have otherwise decreased and vice versa). 
 
+The learning rule will generally have this "hat" shape:\
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/hat.png)\
 A graph where you can try different parameter values can be found [here](https://www.desmos.com/calculator/z0cqxlrq4x)
 
 ###### Default values:
