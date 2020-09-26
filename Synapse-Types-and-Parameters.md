@@ -68,9 +68,10 @@ The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are th
 ##### Learning rule:
 These synapses use Hebbian learning - "neurons that fire together wire together". If the presynaptic and postsynaptic neuron fire near each other, the weight is increased, and if they fire apart from one another, the weight is decreased. \
 More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity).
- - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
- - `STDP_amplitude`: The strength of the learning. Similar to weight_change. 
+ - `exite_width`, `inhib_width`: These parameters correspond to the width of excitation and inhibition respectively. 
+ - `exite_magnitude`, `inhib_magnitude`: These parameters correspond to the strength of excitation and inhibition respectively. (note that both should be positive)
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
+
 A graph where you can try different parameter values can be found [here](https://www.desmos.com/calculator/z0cqxlrq4x)
 
 ###### Default values:
