@@ -30,7 +30,3 @@ Examples specific to [Model Structure](https://github.com/KyrusMama/CPSim/wiki/M
 [Parameter and external stimulus examples](https://github.com/KyrusMama/CPSim/wiki/Parameters#examples-of-external-stimulus)\
 [Output (plotting and saving) examples](https://github.com/KyrusMama/CPSim/wiki/Output#examples)
 
-
-https://github.com/KyrusMama/CPSim/wiki/Model-Structure#examples-of-model-structure
-https://github.com/KyrusMama/CPSim/wiki/Parameters#examples-of-external-stimulus
-https://github.com/KyrusMama/CPSim/wiki/Output#examples
