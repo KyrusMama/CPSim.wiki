@@ -44,6 +44,7 @@ The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are th
 These synapses use spike timing dependent plasticity. In summary, If the presynaptic neuron fires before the postsynaptic neuron, the weight increases. But, If the presynaptic neuron fires after the postsynaptic neuron, the weight decreases. This increase or decrease is inversely proportional to the magnitude of the time between the presynaptic firing and the postsynaptic firing. \
 More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity).
  - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
+ - `STDP_amplitude`: The strength of the learning. Similar to weight_change. 
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
 
 ###### Default values:
@@ -51,7 +52,33 @@ More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-
  - `tau1`: 1.0
  - `tau2`: 2.0
  - `initial_weight`: 1.0
- - `weight_change`: 0.0
  - `relevant_spike_no`: 20
- - `sniff_cycle_period`: 100
+ - `weight_change`: 0.0
+ - `STDP_slope`: 20
+ - `STDP_amplitude`: 0.0001
 
+
+## hat - Basic firing synapse with a "hat" shaped hebbian learning rule. 
+
+##### Parameters:
+`E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight`, `weight_change`, `exite_width`, `inhib_width`, `exite_magnitude`, `inhib_magnitude`
+
+The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are the same as for the [basic synapse](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters#basics---basic-firing-synapse)
+
+##### Learning rule:
+These synapses use Hebbian learning - "neurons that fire together wire together". If the presynaptic and postsynaptic neuron fire near each other, the weight is increased, and if they fire apart from one another, the weight is decreased. \
+More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity).
+ - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
+ - `STDP_amplitude`: The strength of the learning. Similar to weight_change. 
+ - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
+A graph where you can try different parameter values can be found [here](https://www.desmos.com/calculator/z0cqxlrq4x)
+
+###### Default values:
+ - `E`: 70.0
+ - `tau1`: 1.0
+ - `tau2`: 2.0
+ - `initial_weight`: 1.0
+ - `relevant_spike_no`: 20
+ - `weight_change`: 0.0
+ - `STDP_slope`: 20
+ - `STDP_amplitude`: 0.0001
