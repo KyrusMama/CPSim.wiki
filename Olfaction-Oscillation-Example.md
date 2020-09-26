@@ -69,3 +69,11 @@ Also notice that the model already has a command to plot something. The model wi
 ### And so we run the model
 As mentioned, the model will automatically produce a raster plot:
 
+![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/olfac1.png)
+
+Notice that since neurons are numbered in the order they are made, we know that neurons 0-99 are in OSN, 100-199 are in Mitral and 300-399 are in GC, etc. 
+
+Notice that in OSN, we see the expected 8Hz sniff input. \
+However, in Mitral we see the same 8Hz input for the same neurons but with an additional high frequency oscillation over the 8Hz input. \
+Similarly for GC, we also see the 8Hz input, although it is not for a specific group of neurons here. We also high an additional high frequency oscillation over the 8Hz input. 
+
