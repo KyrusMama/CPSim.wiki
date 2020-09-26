@@ -39,10 +39,11 @@ recent presynaptic spikes)x(number of recent postsynaptic spikes)`
 `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight`, `weight_change`, `STDP_slope`, `STDP_amplitude`
 
 The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are the same as for the [basic synapse](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters#basics---basic-firing-synapse)
+
 ##### Learning rule:
-These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
-recent presynaptic spikes)x(number of recent postsynaptic spikes)`
- - `sniff_cycle_period`: This parameter is equal to the number of time steps which are considered "recent" as mentioned above.
+These synapses use spike timing dependent plasticity. In summary, If the presynaptic neuron fires before the postsynaptic neuron, the weight increases. But, If the presynaptic neuron fires after the postsynaptic neuron, the weight decreases. This increase or decrease is inversely proportional to the magnitude of the time between the presynaptic firing and the postsynaptic firing. \
+More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity#:~:text=Spike%2Dtiming%2Ddependent%20plasticity%20(,action%20potentials%20(or%20spikes)).
+ - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
 
 ###### Default values:
