@@ -28,7 +28,7 @@ To load a model, the user must have previously saved a model. Say the user saved
 
 The user can access the file `learning_complete/state.txt` and make changes. For example, the user can add external stimuli, choose new things to plot, etc. 
 
-
+### Extra info:
 Note that near the top of the new `learning_complete/state.txt` file the user will see
 ```
 load_directory learning_complete
