@@ -1,4 +1,4 @@
-#### Model Structure:
+## Model Structure:
 Model structure is used to build all neurons and synapses between them. In general, all neurons are built in groups, and each group is given a name which it can be referred to by. \
 It contains the following commands:
  - `group <neuron type> <group name (str)> <number of neurons (int)>`:  
@@ -11,7 +11,7 @@ It contains the following commands:
    - The `<synapse type>` parameter must be equal to one of the following: `basic` `no_fireS` `STDPS` `hat`
    - Note the `{}` notation in choosing  `<from>` and `<to>`. This is a way of specifying specifically which neurons should be used. Neurons can be specified by using the name of a group, by using pythons `:` notation, by specifying individual id numbers, or a combination. Examples are included below. 
    
-##### Examples of Model Structure
+## Examples of Model Structure
  - Create two groups of 100 basic neurons each and make random basic connections from one to the other with a probability of 0.5. 
  ```
 group basic G1 100
