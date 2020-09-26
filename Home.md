@@ -14,5 +14,6 @@ If you see a TODO, know that that section is still a work in progress.
    + [Model Structure](https://github.com/KyrusMama/CPSim/wiki/Model-Structure)
    + [Parameters](https://github.com/KyrusMama/CPSim/wiki/Parameters)
    + [Output](https://github.com/KyrusMama/CPSim/wiki/Output)
+5. [Save States](https://github.com/KyrusMama/CPSim/wiki/Save-States) 
 
 ## Examples:
