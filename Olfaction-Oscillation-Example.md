@@ -52,3 +52,20 @@ plot neuron raster raster {:} {:}
 
 A summary of the model structure.
 The model has 6 layers, each with 100 neurons. We will focus on 3 of the 6 layers here: OSN (olfactory sensory neurons), Mitral (mitral cells) and GC (granule cells). 
+
+OSN neurons synapse onto Mitral cells in a one-to-one fashion, and so the mitral cells retain the highly neuron specific low frequency oscillations from the OSN.\
+#### Mitral - GC loop:
+Mitral cells synapse onto GC in a randomized fashion. This causes GC to loose the neuron specific detail present in the mitral cells, but they still retain the low frequency oscillations generated from the OSN. \
+GC synapse back onto Mitral cells with **Inhibitory** synapses in a one-to-one fashion. This causes the mitral cells to fire less when the granule cells fire. 
+
+Notice that when the mitral cells fire (due to stimulation from OSN), they cause the granule cells to fire. And when the granule cells fire, they inhibit the mitral cells, preventing them from firing. Since the mitral cells are no longer firing, they no longer excite the granule cells, and so the granule cells stop firing. Since the granule cells are no longer firing, they no longer inhibit the mitral cells, which given inputs from OSN, will start to fire again. And this cycle continues...
+
+This cycle is called the **Mitral-GC loop**. We will demonstrate that it can produce gamma oscillations in the olfactory bulb. 
+
+Finally, take a look at the external stimulus. The OSN neurons are getting a sniff like external stimulus at a frequency of 8Hz. This stimulus will cause theta (8Hz) oscillations in the model. 
+
+Also notice that the model already has a command to plot something. The model will automatically plot a raster plot of all the neurons. 
+
+### And so we run the model
+As mentioned, the model will automatically produce a raster plot:
+
