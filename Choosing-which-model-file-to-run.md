@@ -1,6 +1,6 @@
 #### Choosing which file to run:
 
-To run the simulator, the user must run **main.py**. (Which can be found in the CPSim folder)
+To run the simulator, the user must run **main.py** (Which can be found in the CPSim folder).
 
 When you run the code for the first time, the code will prompt you to enter the model file name that you want to use in the console.
 
