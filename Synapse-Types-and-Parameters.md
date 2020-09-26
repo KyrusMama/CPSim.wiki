@@ -42,7 +42,7 @@ The parameters `E`, `tau1`, `tau2`, `relevant_spike_no`, `initial_weight` are th
 
 ##### Learning rule:
 These synapses use spike timing dependent plasticity. In summary, If the presynaptic neuron fires before the postsynaptic neuron, the weight increases. But, If the presynaptic neuron fires after the postsynaptic neuron, the weight decreases. This increase or decrease is inversely proportional to the magnitude of the time between the presynaptic firing and the postsynaptic firing. \
-More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity#:~:text=Spike%2Dtiming%2Ddependent%20plasticity%20(,action%20potentials%20(or%20spikes)).
+More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity).
  - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
 
