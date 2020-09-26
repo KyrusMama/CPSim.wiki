@@ -1,4 +1,4 @@
-#### Parameters:
+## Parameters:
 Parameters is used to specify parameter values for neurons and connections. It is also used to specify external inputs. 
 ##### Neuron and connection parameter commands:
  - `edit_neurons {<neurons to edit>} <param 1 name> <param 1 value>, <param 2 name> <param 2 value>, ...`\
@@ -15,7 +15,7 @@ Parameters is used to specify parameter values for neurons and connections. It i
  - `sniff {<neurons to stimulate>} {<timesteps to stimulate>} <max stimulus volatage (float)> <frequency> <centered on which neuron (int)> <standard deviation (int)>`\
  This command attempts to replicate the stimulation received by the olfactory bulb due to respiration. The stimulus rises with inhalation and falls with exhalation, following a sinusoidal pattern with the specified frequency. Furthermore, the stimulus is also presented in a normal distribution, centered on one neuron. At the peak of inhalation, the center neuron will receive the maximum stimulus, and this stimulus will drop off for other neurons based on the standard deviation. 
  
- #### Examples of external stimulus:
+ ## Examples of external stimulus:
 ##### Example 1
 Consider:
 ```
