@@ -1,5 +1,5 @@
 1. [Home](https://github.com/KyrusMama/CPSim/wiki)
-2. [Python Setup](https://github.com/KyrusMama/CPSim/wiki/Python-Setup)
+2. [Python Setup/ Running the Code](https://github.com/KyrusMama/CPSim/wiki/Python-Setup)
 3. [Choosing which model file to run](https://github.com/KyrusMama/CPSim/wiki/Choosing-which-model-file-to-run)
 4. [Model File Format](https://github.com/KyrusMama/CPSim/wiki/Model-File-Format)
    + [Simulator Setup](https://github.com/KyrusMama/CPSim/wiki/Simulator-Setup)
