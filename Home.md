@@ -5,8 +5,7 @@ Remember that everything is still "work in progress" and so we appreciate any fe
 
 The [Introduction](https://github.com/KyrusMama/CPSim/wiki/Introduction) is a great place to start!
 
-**Important: 
-The easiest way to build your first few models is by copying an already existing example, and modifying it. I recommend that the user does not attempt to read through all the [Model File Format](https://github.com/KyrusMama/CPSim/wiki/Model-File-Format) details at the beginning, since it can get quite complicated and overwhelming. The user should try editing a pre-existing model first, and then look at the details if needed.** 
+**Important: The easiest way to build your first few models is by copying an already existing example, and modifying it. I recommend that the user does not attempt to read through all the [Model File Format](https://github.com/KyrusMama/CPSim/wiki/Model-File-Format) details at the beginning since it can get quite complicated and overwhelming. The user should try editing a pre-existing model first, and then look at the details if needed.** 
 
 ## Table of contents:
 1. [Home](https://github.com/KyrusMama/CPSim/wiki)
