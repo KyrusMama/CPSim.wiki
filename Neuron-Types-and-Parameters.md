@@ -43,18 +43,6 @@ These neurons are a variant of the basic neurons. However, when they fire a lot,
  - `calcium_inhibition_sample_t`: 1000
  - `calcium_inhibition_slope`: 25.0
 
-## nsn - Non spiking neurons.
-These neurons do not spike but instead output a linear function of their voltage at all times. \
-Note that these neurons must be used with non spiking synapses. (all synapses from this neuron must be non spiking)
-
-##### Parameters: 
-`time_constant`
- - `time_constant`: The time constant affects how rapidly the neuron's voltage will change. This change can either be the leak, or the change resulting from another neuron synapsed onto this neuron. Note that this does not effect external stimuli.
-    - Leak: they have a fixed resting voltage set to 0. The voltage of an isolated neuron will gradually return to 0 over time. 
-
-###### Default values:
- - `time_constant`: 1.0
-
 ## calcium_pyr_inhib - Calcium gated pyramidal leaky integrate and fire neurons. 
 An alternate implementation on calcium gated neurons, in which the neurons self-inhibit every time they fire. 
 
@@ -69,11 +57,6 @@ These neurons are a variant of the basic neurons. However, when they fire a lot,
     - `sigmoid_slope`: Determines how random neuron firing is. The higher the sigmoid_slope, the more random the firing. When the sigmoid_slope is 0, the neuron will always fire if and only if its voltage is above the sigmoid_center. 
  - `refractory_voltage`: When the neuron fires, its voltage will immediately return to the refractory_voltage. 
  - Calcium inhibition: If these neurons fire frequently, it becomes more difficult for them to fire again. Here, you can think of this as self inhibition, as if these neurons had inhibitory synapses from themselves onto themselves. This depends on:
-            "ca_inhib_relevant_spike_no": 20,
-            "ca_inhib_tau1": 10.,
-            "ca_inhib_tau2": 20.,
-            "ca_inhib_weight": 0.1,
-            "ca_inhib_E": -10
     - `ca_inhib_relevant_spike_no`: This is an efficiency parameter, the higher this is the more spikes are counted in the implementation. 
     - `ca_inhib_tau1`, `ca_inhib_tau2`: These parameters are equivalent to `tau1` and `tau2` in [basic synapse](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters#basics---basic-firing-synapse), and represent how long the inhibition lasts and when it is strongest. 
     - `ca_inhib_weight`: This parameter is equivalent to `initial_weight` in [basic synapse](https://github.com/KyrusMama/CPSim/wiki/Synapse-Types-and-Parameters#basics---basic-firing-synapse), and represents how strong the inhibition is. This value should be positive, and this weight never changes.
@@ -84,8 +67,11 @@ These neurons are a variant of the basic neurons. However, when they fire a lot,
  - `sigmoid_center`: 0.0
  - `sigmoid_slope`: 0.0
  - `refractory_voltage`: 0.0
- - `calcium_inhibition_sample_t`: 1000
- - `calcium_inhibition_slope`: 25.0
+ - `ca_inhib_relevant_spike_no`: 20
+ - `ca_inhib_tau1`: 10.
+ - `ca_inhib_tau2`: 20.
+ - `ca_inhib_weight`: 0.1
+ - `ca_inhib_E`: -10
 
 ## nsn - Non spiking neurons.
 These neurons do not spike but instead output a linear function of their voltage at all times. \
