@@ -45,6 +45,7 @@ More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-
  - `STDP_slope`: This parameter determines how quickly the strength of the weight change drops off as the presynaptic firing and the postsynaptic firing get further away from one another. 
  - `STDP_amplitude`: The strength of the learning. Similar to weight_change. 
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will decrease the weight instead of increasing it. 
+ - `update_interval`: This denotes when the weight change should actually take place. For example, if 100, then the weight of the synapse will only be changed every 100th time step. Note that the value of the change in weight still depends on all the time steps, and does not depend only on every 100th time step.
 
 ###### Default values:
  - `E`: 70.0
@@ -55,6 +56,7 @@ More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-
  - `weight_change`: 0.0
  - `STDP_slope`: 20
  - `STDP_amplitude`: 0.0001
+ - `update_interval`: 1
 
 
 ## hat - Basic firing synapse with a "hat" shaped hebbian learning rule. 
@@ -70,6 +72,7 @@ More information can be found [here](https://en.wikipedia.org/wiki/Spike-timing-
  - `exite_width`, `inhib_width`: These parameters correspond to the width of excitation and inhibition respectively. 
  - `exite_magnitude`, `inhib_magnitude`: These parameters correspond to the strength of excitation and inhibition respectively. (note that both should be positive)
  - `weight_change`: This parameter represents the rate of learning. The higher it is, the faster the synapse's weight will change. If the weight_change is negative, the learning rule will be reversed (weight will increase when it would have otherwise decreased and vice versa). 
+ - `update_interval`: This denotes when the weight change should actually take place. For example, if 100, then the weight of the synapse will only be changed every 100th time step. Note that the value of the change in weight still depends on all the time steps, and does not depend only on every 100th time step.
 
 The learning rule will generally have this "hat" shape:\
 ![Image not found](https://github.com/KyrusMama/CPSim/wiki/Images/hat.png)\
@@ -86,6 +89,7 @@ A graph where you can try different parameter values can be found [here](https:/
  - `inhib_width`: 4.0
  - `exite_magnitude`: 1.0
  - `inhib_magnitude`: 1.0
+ - `update_interval`: 1
 
 ## no_fireS - Non firing synapses
 These synapses translate a neuron's voltage directly to an output. They do not need the presynaptic neuron to fire to have an effect. They should be used with non firing neurons. 
