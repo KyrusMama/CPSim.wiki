@@ -15,8 +15,7 @@ In this example `tau1`=3, `tau2`=4
 You can study the effect of the tau values on the g graph [here](https://www.desmos.com/calculator/31v44qz0ae)
  - `relevant_spike_no`: This parameter determines how many spikes are used to compute g (it calculates g values for each presynaptic spike independently, and adds the results)
  - `E`: This parameter represents the Nernst potential. This synapse will attempt to **pull** the postsynaptic neuron's voltage towards this potential. If this value is negative, the synapse will be inhibitory (if the weight is positive). This is the preferred method of making a synapse inhibitory. 
- - `initial_weight`: This is the weight of the synapse at the beginning of the model. If there is no learning, it will remain the weight permanently. The higher the weight of the synapse, the more of an effect it will have. If the weight is negative, the synapse will be inhibitory (if `E` is positive). 
-    - Note that a negative weight will attempt to **push** the the postsynaptic neuron's voltage away from `E` (the synapse will get stronger the further apart they get). 
+ - `initial_weight`: This is the weight of the synapse at the beginning of the model. If there is no learning, it will remain the weight permanently. The higher the weight of the synapse, the more of an effect it will have. A synapse's weight should always be positive or 0, and will never be negative. To make a synapse inhibitory, `E` must be negative. 
 
 ##### Learning rule:
 These synapses have a simple learning rule. Their synaptic weight will change in proportion to `(number of 
