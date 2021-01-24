@@ -47,6 +47,8 @@ When plotting or saving data, the user must choose to apply one of several funct
  - `mean_psd`: This will compute the average power spectral density for the data (averaged over all neurons/synapses). 
  - `mean_over_time`: This will compute the average of the data for a set of neurons (independently for each neuron) over time. 
  - `sum_over_time`: This will compute the sum of the data for a set of neurons (independently for each neuron) over time. 
+ - `total_sum`: This will compute the sum of the data over a set of neurons and over time, returning a single number. 
+ - `total_mean`: This will compute the mean of the data over a set of neurons and over time, returning a single number. 
 
 
 Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
