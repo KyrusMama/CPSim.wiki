@@ -5,7 +5,9 @@ It contains the following commands:
  This is the command used to build groups of neurons. It specifies the type of neurons being built, the name of the group being built and the number of neurons this group should contain. When neurons are built, each neuron is given a unique identification number, ascending from 0 in the order they are built. 
    - The `<neuron type>` parameter must be equal to one of the following: `basic` `nsn` `calcium_pyr`
  - `connect <connection name (str)> <synapse type> {<from>} {<to>} <optional: probability (float)>`:\
- This command cycles through all the neurons in `<from>` and `<to>` and connects them with a new synapse with the specified probability (if unspecified, it assumes 1).
+ This command cycles through all the neurons in `<from>` and `<to>` and connects them with a new synapse with the specified probability (if unspecified, it assumes 1). Note that this function will not allow neurons to synapse onto themselves. 
+ - `connect_with_reps <connection name (str)> <synapse type> {<from>} {<to>} <optional: probability (float)>`:\
+ This command is identical to `connect`, except it allows neurons to synapse onto themselves. 
  - `connect_one_to_one <connection name (str)> <synapse type> {<from>} {<to>} <optional: probability (float)>`:\
  This command pairs up neurons in `<from>` and `<to>` and connects them. `<from>` and `<to>` must have the same number of neurons. 
    - The `<synapse type>` parameter must be equal to one of the following: `basic` `no_fireS` `STDPS` `hat`
