@@ -45,6 +45,8 @@ When plotting or saving data, the user must choose to apply one of several funct
  - `mean`: This computes the mean of all the data over all the neurons or synapses. eg: You can use this to get the "local feild potential" of a group of neurons. 
  - `psd`: This will compute the power spectral density for the data. Note that if you use psd for multiple neurons or synapses, you will get multiple plots, one for each neuron or synapse. 
  - `mean_psd`: This will compute the average power spectral density for the data (averaged over all neurons/synapses). 
+ - `mean_over_time`: This will compute the average of the data for a set of neurons (independently for each neuron) over time. 
+ - `sum_over_time`: This will compute the sum of the data for a set of neurons (independently for each neuron) over time. 
 
 
 Note: You can find a brief introduction to power spectral density and spectrograms: [power spectral density](https://en.wikipedia.org/wiki/Spectral_density), [spectrograms](https://en.wikipedia.org/wiki/Spectrogram)
